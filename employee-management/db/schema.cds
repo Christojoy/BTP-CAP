@@ -23,6 +23,6 @@ entity Projects {
   key ID       : UUID;
   projectName  : String(100);
   role         : String(50);
-  employees    : Association to Details;
+  employee     : Association to Details;
 }
 
