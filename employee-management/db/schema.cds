@@ -4,7 +4,7 @@ entity Departments {
   key code     : String(20);
   name         : String(50);
   location     : String(50);
-  employees    : Association to many Departments on employees.dept = $self;
+  employees    : Association to many Details on employees.dept = $self;
 }
 
 entity Details {
@@ -16,7 +16,7 @@ entity Details {
   salary       : Decimal(12, 2);
 
   dept         : Association to Departments;
-  projects     : Composition to many Projects on projects.employee = $self;
+  projects     : Composition of many Projects on projects.employee = $self;
 }
 
 entity Projects {
